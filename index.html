@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bike Store</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+    .bike {
+      background: white;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin: 10px;
+      padding: 15px;
+      width: 300px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .bike img {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+    .bike h2 {
+      margin: 10px 0 5px;
+    }
+    .bike p {
+      font-size: 14px;
+    }
+    .price {
+      font-weight: bold;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Our Bike Store</h1>
+    <p>Find your perfect ride!</p>
+  </header>
+
+  <div class="container">
+    <div class="bike">
+      <img src="https://via.placeholder.com/300x200?text=Mountain+Bike" alt="Mountain Bike">
+      <h2>Mountain Bike</h2>
+      <p>Great for off-road adventures and rough terrain. Durable and reliable.</p>
+      <p class="price">$499.99</p>
+    </div>
+
+    <div class="bike">
+      <img src="https://via.placeholder.com/300x200?text=Road+Bike" alt="Road Bike">
+      <h2>Road Bike</h2>
+      <p>Lightweight and fast – ideal for pavement and speed enthusiasts.</p>
+      <p class="price">$699.99</p>
+    </div>
+
+    <div class="bike">
+      <img src="https://via.placeholder.com/300x200?text=Electric+Bike" alt="Electric Bike">
+      <h2>Electric Bike</h2>
+      <p>Ride farther with less effort. Perfect for commuting and longer rides.</p>
+      <p class="price">$999.99</p>
+    </div>
+  </div>
+
+</body>
+</html>
